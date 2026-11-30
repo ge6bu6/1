@@ -430,34 +430,10 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91吃瓜喽(瑟+瓜).py"
     },
     {
-      "key": "91porn",
-      "name": "91porn.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91porn.py"
-    },
-    {
-      "key": "91porn_1",
-      "name": "91porn_1.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91porn_1.py"
-    },
-    {
       "key": "91Porn蝌蚪窝",
       "name": "91Porn蝌蚪窝.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91Porn蝌蚪窝.py"
-    },
-    {
-      "key": "91热爆",
-      "name": "91热爆.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91热爆.py"
-    },
-    {
-      "key": "91porna",
-      "name": "91porna.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91porna.py"
     },
     {
       "key": "每日大赛",
