@@ -532,28 +532,10 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/绿果鉴_瑟瑟.py"
     },
     {
-      "key": "2048成人短剧",
-      "name": "2048成人短剧.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/2048成人短剧.py"
-    },
-    {
       "key": "禁果短剧",
       "name": "禁果短剧.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/禁果短剧.py"
-    },
-    {
-      "key": "PTT短剧",
-      "name": "PTT短剧.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/PTT短剧.py"
-    },
-    {
-      "key": "夜社短剧",
-      "name": "夜社短剧.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/夜社短剧.py"
     },
     {
       "key": "ASMR听书",
