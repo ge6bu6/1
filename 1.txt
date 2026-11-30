@@ -10,18 +10,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/独播库.py"
     },
     {
-      "key": "全剧得",
-      "name": "全剧得.py",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/全剧得.py"
-    },
-    {
-      "key": "影探聚合",
-      "name": "影探聚合.py",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/影探聚合.py"
-    },
-    {
       "key": "采集合集",
       "name": "采集合集.py",
       "type": 3,
