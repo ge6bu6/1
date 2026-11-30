@@ -466,12 +466,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/每日大赛.py"
     },
     {
-      "key": "每日大乱斗",
-      "name": "每日大乱斗.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/每日大乱斗.py"
-    },
-    {
       "key": "91成人短剧_1",
       "name": "91成人短剧_1.py｜🔞",
       "type": 3,
@@ -482,12 +476,6 @@
       "name": "91出品短剧.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91出品短剧.py"
-    },
-    {
-      "key": "51短剧",
-      "name": "51短剧.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/51短剧.py"
     },
     {
       "key": "57短剧",
