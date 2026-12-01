@@ -88,12 +88,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/Chaturbate.py"
     },
     {
-      "key": "yyds直播",
-      "name": "yyds直播.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/yyds直播.py"
-    },
-    {
       "key": "HoHoJ",
       "name": "HoHoJ.py｜🔞",
       "type": 3,
@@ -110,12 +104,6 @@
       "name": "javmenu.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/javmenu.py"
-    },
-    {
-      "key": "bestjavporn",
-      "name": "bestjavporn.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/bestjavporn.py"
     },
     {
       "key": "freepornvideos",
@@ -172,18 +160,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/ggjav.py"
     },
     {
-      "key": "FCJAV",
-      "name": "FCJAV.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/FCJAV.py"
-    },
-    {
-      "key": "MissAV",
-      "name": "MissAV.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/MissAV.py"
-    },
-    {
       "key": "Jable",
       "name": "Jable.py｜🔞",
       "type": 3,
@@ -220,12 +196,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/xhamster.py"
     },
     {
-      "key": "eporner",
-      "name": "EPORNER.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/EPORNER.py"
-    },
-    {
       "key": "fullhd",
       "name": "FullHD.py｜🔞",
       "type": 3,
@@ -256,18 +226,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/kiss.py"
     },
     {
-      "key": "FCJAVXF",
-      "name": "FCJAVXF.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/FCJAVXF.py"
-    },
-    {
-      "key": "AVTO",
-      "name": "AVTO.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/AVTO.py"
-    },
-    {
       "key": "AVtop110",
       "name": "AVtop110.py｜🔞",
       "type": 3,
@@ -280,22 +238,10 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/JAVgo.py"
     },
     {
-      "key": "javsb",
-      "name": "javsb.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/javsb.py"
-    },
-    {
       "key": "pinporn",
       "name": "pinporn.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/pinporn.py"
-    },
-    {
-      "key": "321av",
-      "name": "321av.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/321av.py"
     },
     {
       "key": "sst",
@@ -328,12 +274,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/tiktok.py"
     },
     {
-      "key": "heiliao",
-      "name": "heiliao.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/heiliao.py"
-    },
-    {
       "key": "黑料论坛",
       "name": "黑料论坛.py｜🔞",
       "type": 3,
@@ -364,12 +304,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/一线黑料.py"
     },
     {
-      "key": "xigua51",
-      "name": "xigua51.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/xigua51.py"
-    },
-    {
       "key": "51Hub",
       "name": "51Hub.py｜🔞",
       "type": 3,
@@ -380,42 +314,6 @@
       "name": "57吃瓜.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/57吃瓜.py"
-    },
-    {
-      "key": "51爆料终极完美版",
-      "name": "51爆料终极完美版.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/51爆料终极完美版.py"
-    },
-    {
-      "key": "51大赛终极完美版",
-      "name": "51大赛终极完美版.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/51大赛终极完美版.py"
-    },
-    {
-      "key": "91吃瓜中心终极完美版",
-      "name": "91吃瓜中心终极完美版.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91吃瓜中心终极完美版.py"
-    },
-    {
-      "key": "网页吃瓜",
-      "name": "网页吃瓜.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/网页吃瓜.py"
-    },
-    {
-      "key": "007吃瓜",
-      "name": "007吃瓜.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/007吃瓜.py"
-    },
-    {
-      "key": "91吃瓜中心",
-      "name": "91吃瓜中心.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91吃瓜中心.py"
     },
     {
       "key": "91大赛",
@@ -440,18 +338,6 @@
       "name": "每日大赛.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/每日大赛.py"
-    },
-    {
-      "key": "91成人短剧_1",
-      "name": "91成人短剧_1.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91成人短剧_1.py"
-    },
-    {
-      "key": "91出品短剧",
-      "name": "91出品短剧.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91出品短剧.py"
     },
     {
       "key": "57短剧",
@@ -502,52 +388,10 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/禁果短剧.py"
     },
     {
-      "key": "ASMR听书",
-      "name": "ASMR听书.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/ASMR听书.py"
-    },
-    {
-      "key": "有声骚麦",
-      "name": "有声骚麦.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/有声骚麦.py"
-    },
-    {
-      "key": "91动漫",
-      "name": "91动漫.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91动漫.py"
-    },
-    {
-      "key": "4k日本动漫",
-      "name": "4k日本动漫.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/4k日本动漫.py"
-    },
-    {
-      "key": "3d涩动漫",
-      "name": "3d涩动漫.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/3d涩动漫.py"
-    },
-    {
-      "key": "NM动漫",
-      "name": "NM动漫.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/NM动漫.py"
-    },
-    {
       "key": "AVBeBe",
       "name": "AVBeBe.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/AVBeBe.py"
-    },
-    {
-      "key": "hanime1",
-      "name": "hanime1动漫.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/hanime1.py"
     },
     {
       "key": "hanime1_1",
@@ -578,18 +422,6 @@
       "name": "UAA_1.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/UAA_1.py"
-    },
-    {
-      "key": "UAA有声",
-      "name": "UAA有声.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/UAA有声.py"
-    },
-    {
-      "key": "推特APP",
-      "name": "推特APP.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/推特APP.py"
     },
     {
       "key": "推特涩涩",
@@ -634,12 +466,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/草榴社区_1.py"
     },
     {
-      "key": "糖心Vlog_1",
-      "name": "糖心Vlog_1.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/糖心Vlog_1.py"
-    },
-    {
       "key": "海角乱伦",
       "name": "海角乱伦(关梯).py｜🔞",
       "type": 3,
@@ -682,12 +508,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/Taiav.py"
     },
     {
-      "key": "One",
-      "name": "One.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/One.py"
-    },
-    {
       "key": "18av主站",
       "name": "18av主站.py｜🔞",
       "type": 3,
@@ -704,12 +524,6 @@
       "name": "黄色仓库动态版.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/黄色仓库动态版.py"
-    },
-    {
-      "key": "madou8",
-      "name": "madou8.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/madou8.py"
     },
     {
       "key": "麻豆社",
@@ -730,22 +544,10 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/8X8X.py"
     },
     {
-      "key": "JAV36",
-      "name": "JAV36.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/JAV36.py"
-    },
-    {
       "key": "TOPTV",
       "name": "TOPTV.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/TOPTV.py"
-    },
-    {
-      "key": "avgood",
-      "name": "avgood.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/avgood.py"
     },
     {
       "key": "九九归一",
@@ -764,24 +566,6 @@
       "name": "DSAV.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/DSAV.py"
-    },
-    {
-      "key": "iQQTV",
-      "name": "iQQTV.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/iQQTV.py"
-    },
-    {
-      "key": "七哥大洋马",
-      "name": "七哥大洋马.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/七哥大洋马.py"
-    },
-    {
-      "key": "91jav",
-      "name": "91jav.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/91jav.py"
     },
     {
       "key": "绯色天际",
