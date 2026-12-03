@@ -1945,14 +1945,6 @@
    {
       "name": "Adult",
       "url": "https://gh-proxy.org/https://github.com/atsushi444/iptv/blob/main/adult.m3u"
-    },
-   {
-      "name": "A",
-      "url": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/A.txt"
-    },
-   {
-      "name": "B",
-      "url": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/B.txt"
     }
   ]
 }
