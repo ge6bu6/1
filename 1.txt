@@ -196,6 +196,12 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/xhamster.py"
     },
     {
+      "key": "Beeg",
+      "name": "Beeg.py｜🔞",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/Beeg.py"
+    },
+    {
       "key": "fullhd",
       "name": "FullHD.py｜🔞",
       "type": 3,
