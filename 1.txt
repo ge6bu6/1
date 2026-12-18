@@ -400,34 +400,10 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/AVBeBe.py"
     },
     {
-      "key": "hanime1_1",
-      "name": "hanime1_1.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/hanime1_1.py"
-    },
-    {
-      "key": "hanime1_2",
-      "name": "hanime1_2.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/hanime1_2.py"
-    },
-    {
       "key": "KoreanBJ",
       "name": "KoreanBJ.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/KoreanBJ.py"
-    },
-    {
-      "key": "UAA",
-      "name": "UAA.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/UAA.py"
-    },
-    {
-      "key": "UAA_1",
-      "name": "UAA_1.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/UAA_1.py"
     },
     {
       "key": "推特涩涩",
