@@ -250,12 +250,6 @@
       "api": "https://19q.cc/api.php/provide/vod"
     },
     {
-      "key": "龙哥",
-      "name": "龙哥 | 采集",
-      "type": 1,
-      "api": "http://lg.cmvip.cn/output/api.json"
-    },
-    {
       "key": "黄色仓库",
       "name": "黄色仓库",
       "type": 1,
