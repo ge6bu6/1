@@ -5,10 +5,6 @@ CF优选：
 https://raw.githubusercontent.com/vipmc838/cf_best_ip/refs/heads/main/cloudflare_bestip.txt
 https://raw.githubusercontent.com/gslege/CloudflareIP/refs/heads/main/country.txt
 
-
-https://ghfast.top/https://raw.githubusercontent.com/laozheng520/jk/main/宜优精选.json
-https://gh-proxy.org/https://raw.githubusercontent.com/energy65/yl/refs/heads/main/foreveryld.json
-
 独立弹幕服务地址
 https://github.com/YYDS678/danmu_api/releases/download/latest/danmu_api_server.cjs.md5
 
