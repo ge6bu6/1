@@ -1,4 +1,4 @@
-"api_site": [
+[
         {
             "name": "TV-电影天堂资源",
             "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
@@ -566,4 +566,4 @@
             "bz": "0",
             "paichu": ""
         }
-    ]
+]
