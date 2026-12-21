@@ -123,12 +123,6 @@
       "api": "https://api.huosuapi.cc/api.php/provide/vod/"
     },
     {
-      "key": "巨量",
-      "name": "巨量 | 采集",
-      "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod/from/jlm3u8/at/json/"
-    },
-    {
       "key": "性吧",
       "name": "性吧 | 采集",
       "type": 1,
