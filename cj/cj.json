@@ -114,14 +114,6 @@
     "quickSearch": 1
   },
   {
-    "key": "西瓜资源",
-    "name": "西瓜资源",
-    "type": 1,
-    "api": "https://xiguazy.tv/api.php/provide/vod/",
-    "searchable": 1,
-    "quickSearch": 1
-  },
-  {
     "key": "无水印采集",
     "name": "无水印采集",
     "type": 1,
@@ -289,12 +281,4 @@
     "searchable": 1,
     "quickSearch": 1
   },
-  {
-    "key": "爱奇艺资源",
-    "name": "爱奇艺资源",
-    "type": 1,
-    "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-    "searchable": 1,
-    "quickSearch": 1
-  }
 ]
