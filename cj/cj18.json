@@ -13,12 +13,6 @@
       "api": "https://apidanaizi.com/api.php/provide/vod"
     },
     {
-      "key": "麻豆视频",
-      "name": "麻豆 | 采集",
-      "type": 1,
-      "api": "https://91md.me/api.php/provide/vod/"
-    },
-    {
       "key": "淫水机资源站",
       "name": "水机 | 采集",
       "type": 0,
@@ -92,12 +86,6 @@
       "api": "https://jkunzyapi.com/api.php/provide/vod/"
     },
     {
-      "key": "乐播",
-      "name": "乐播 | 采集",
-      "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/"
-    },
-    {
       "key": "滴滴",
       "name": "滴滴 | 采集",
       "type": 1,
@@ -127,12 +115,6 @@
       "name": "性吧 | 采集",
       "type": 1,
       "api": "https://json.xingba222.com/api.php/provide/vod/"
-    },
-    {
-      "key": "19",
-      "name": "19 | 采集",
-      "type": 1,
-      "api": "https://19q.cc/api.php/provide/vod"
     },
     {
       "key": "黄色仓库",
