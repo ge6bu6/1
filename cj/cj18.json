@@ -10,8 +10,7 @@
       "key": "souav",
       "name": "souav | 采集",
       "type": 1,
-      "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
-      "playUrl": "https://jiexi.souavzyw.top/m3u8/?url="
+      "api": "https://api.souavzy.vip/api.php/provide/vod/"
     },
     {
       "key": "AV资源",
