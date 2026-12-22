@@ -1,4 +1,5 @@
-[
+{
+  "sites": [
   {
     "key": "影探",
     "name": "影探",
@@ -413,11 +414,12 @@
       "type": 1,
       "api": "https://api.heiapi.cc/api.php/provide/vod/"
     }
-  ]
+  ],
   "lives": [
     {
       "name": "adult",
       "url": "https://gh-proxy.org/https://github.com/atsushi444/iptv/blob/main/adult.m3u"
     }
   ]
+}
 
