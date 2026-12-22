@@ -413,7 +413,7 @@
       "type": 1,
       "api": "https://api.heiapi.cc/api.php/provide/vod/"
     }
-  ],
+  ]
   "lives": [
     {
       "name": "adult",
