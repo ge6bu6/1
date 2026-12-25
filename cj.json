@@ -338,12 +338,6 @@
       "api": "https://apilj.com/api.php/provide/vod/"
     },
     {
-      "key": "黄AV资源站",
-      "name": "AV | 采集",
-      "type": 0,
-      "api": "https://www.pgxdy.com/api/xml.php"
-    },
-    {
       "key": "155资源站",
       "name": "155 | 采集",
       "type": 1,
