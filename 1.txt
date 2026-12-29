@@ -52,10 +52,22 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/瑟瑟直播.py"
     },
     {
+      "key": "半糖直播",
+      "name": "半糖直播.py｜🔞",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/半糖直播.py"
+    },
+        {
       "key": "StripChat",
       "name": "StripChat.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/StripChat.py"
+    },
+        {
+      "key": "Pandalive",
+      "name": "Pandalive.py｜🔞",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/Pandalive.py"
     },
     {
       "key": "Cam4",
@@ -299,9 +311,15 @@
     },
     {
       "key": "草榴社区",
-      "name": "草榴社区(关梯).py｜🔞",
+      "name": "草榴社区.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/草榴社区.py"
+    },
+    {
+      "key": "海角",
+      "name": "海角.py｜🔞",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/海角.py"
     },
     {
       "key": "茄子精品",
