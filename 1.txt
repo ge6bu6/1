@@ -382,12 +382,6 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/hanime1.py"
     },
     {
-      "key": "youav3",
-      "name": "youav3.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/youav3.py"
-    },
-    {
       "key": "草莓视频",
       "name": "草莓视频.py｜🔞",
       "type": 3,
@@ -406,22 +400,10 @@
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/合欢宗日记.py"
     },
     {
-      "key": "蓝果短剧",
-      "name": "蓝果短剧.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/蓝果短剧.py"
-    },
-    {
       "key": "乱伦伊甸园",
       "name": "乱伦伊甸园.py｜🔞",
       "type": 3,
       "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/乱伦伊甸园.py"
-    },
-    {
-      "key": "片网",
-      "name": "片网.py｜🔞",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/py/片网.py"
     },
     {
       "key": "少妇白洁",
