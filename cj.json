@@ -7,14 +7,6 @@
     "api": "http://192.129.140.23:5757/api/独播库?do=py&pwd=dzyyds"
   },
   {
-    "key": "影牛",
-    "name": "影牛",
-    "type": 1,
-    "api": "https://moovie.c2v2.com/api/vod",
-    "searchable": 1,
-    "quickSearch": 1
-  },
-  {
     "key": "非凡资源",
     "name": "非凡资源",
     "type": 1,
@@ -63,14 +55,6 @@
     "quickSearch": 1
   },
   {
-    "key": "红果影视",
-    "name": "红果影视",
-    "type": 1,
-    "api": "https://hong.hgyx.vip/api.php/provide/vod",
-    "searchable": 1,
-    "quickSearch": 1
-  },
-  {
     "key": "家和影视",
     "name": "家和影视",
     "type": 1,
@@ -87,18 +71,10 @@
     "quickSearch": 1
   },
   {
-    "key": "全民┃影视",
-    "name": "全民┃影视",
+    "key": "全民影视",
+    "name": "全民影视",
     "type": 1,
     "api": "http://www.cmov.cn/api.php/provide/vod/",
-    "searchable": 1,
-    "quickSearch": 1
-  },
-  {
-    "key": "艾旦影视",
-    "name": "艾旦影视",
-    "type": 1,
-    "api": "https://www.lovedan.net/api.php/provide/vod/",
     "searchable": 1,
     "quickSearch": 1
   },
@@ -167,34 +143,10 @@
     "quickSearch": 1
   },
   {
-    "key": "芒果资源",
-    "name": "芒果资源",
-    "type": 0,
-    "api": "https://caiji.mgzyapi.com/api.php/provide/vod/at/xml/",
-    "searchable": 1,
-    "quickSearch": 1
-  },
-  {
     "key": "母鸡资源",
     "name": "母鸡资源",
     "type": 1,
     "api": "https://mujiziyuan00.com/api.php/provide/vod/?ac=list",
-    "searchable": 1,
-    "quickSearch": 1
-  },
-  {
-    "key": "吉吉资源",
-    "name": "吉吉资源",
-    "type": 0,
-    "api": "https://caiji.jjzyapi.com/api.php/provide/vod/at/xml/",
-    "searchable": 1,
-    "quickSearch": 1
-  },
-  {
-    "key": "淘片资源",
-    "name": "淘片资源",
-    "type": 0,
-    "api": "https://taopianapi.com/cjapi/mc10/vod/xml.html",
     "searchable": 1,
     "quickSearch": 1
   },
@@ -283,31 +235,6 @@
       "api": "https://apidanaizi.com/api.php/provide/vod"
     },
     {
-      "key": "淫水机资源站",
-      "name": "水机 | 采集",
-      "type": 0,
-      "api": "https://www.xrbsp.com/api/xml.php"
-    },
-    {
-      "key": "香奶儿资源站",
-      "name": "香奶 | 采集",
-      "type": 0,
-      "api": "https://www.gdlsp.com/api/xml.php"
-    },
-    {
-      "key": "白嫖",
-      "name": "白嫖 | 采集",
-      "type": 0,
-      "api": "https://www.kxgav.com/api/xml.php"
-    },
-    {
-      "key": "大地",
-      "name": "大地 | 采集",
-      "type": 0,
-      "api": "https://dadiapi.com/apple_m3u8.php",
-      "playUrl": "https://play.dadiapi.com/watch?url="
-    },
-    {
       "key": "番号",
       "name": "番号 | 采集",
       "type": 1,
@@ -318,18 +245,6 @@
       "name": "鲨鱼 | 采集",
       "type": 1,
       "api": "https://shayuapi.com/api.php/provide/vod/"
-    },
-    {
-      "key": "美少女",
-      "name": "少女 | 采集",
-      "type": 0,
-      "api": "https://www.msnii.com/api/xml.php"
-    },
-    {
-      "key": "小湿妹",
-      "name": "湿妹 | 采集",
-      "type": 0,
-      "api": "http://www.afasu.com/api/xml.php"
     },
     {
       "key": "辣椒",
